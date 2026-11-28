@@ -1,0 +1,1962 @@
+{
+  "heldOutIds": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51
+  ],
+  "developmentIds": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20,
+    22,
+    23,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    34,
+    35,
+    37,
+    38,
+    40,
+    41,
+    43,
+    44,
+    46,
+    47,
+    49,
+    50,
+    52,
+    53
+  ],
+  "developmentEligible": 288,
+  "total": 136,
+  "eligible": 136,
+  "estimated": 136,
+  "returnedAll": 136,
+  "mae": 0.4338,
+  "baseline": 17.5,
+  "baselineMae": 2.2132,
+  "crossingMae": 3.2941,
+  "within2": 133,
+  "bias": -0.1618,
+  "raterGap": 0.2794,
+  "maeVsReader": [
+    0.4853,
+    0.4559
+  ],
+  "worst": {
+    "id": 27,
+    "window": 7,
+    "raters": [
+      7,
+      14
+    ],
+    "eligible": true,
+    "reference": 10.5,
+    "crossings": 20,
+    "estimate": 15,
+    "error": 4.5
+  },
+  "perRecording": [
+    {
+      "id": 3,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.3125
+    },
+    {
+      "id": 6,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.875
+    },
+    {
+      "id": 9,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.0625
+    },
+    {
+      "id": 12,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.6875
+    },
+    {
+      "id": 15,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.625
+    },
+    {
+      "id": 18,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0
+    },
+    {
+      "id": 21,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.3125
+    },
+    {
+      "id": 24,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.125
+    },
+    {
+      "id": 27,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.8125
+    },
+    {
+      "id": 30,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.375
+    },
+    {
+      "id": 33,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 1.0625
+    },
+    {
+      "id": 36,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.3125
+    },
+    {
+      "id": 39,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.375
+    },
+    {
+      "id": 42,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.125
+    },
+    {
+      "id": 45,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.25
+    },
+    {
+      "id": 48,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.9375
+    },
+    {
+      "id": 51,
+      "eligible": 8,
+      "estimated": 8,
+      "mae": 0.125
+    }
+  ],
+  "windows": [
+    {
+      "id": 3,
+      "window": 0,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 18,
+      "estimate": 17,
+      "error": 0
+    },
+    {
+      "id": 3,
+      "window": 1,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 17,
+      "estimate": 17,
+      "error": 1
+    },
+    {
+      "id": 3,
+      "window": 2,
+      "raters": [
+        18,
+        19
+      ],
+      "eligible": true,
+      "reference": 18.5,
+      "crossings": 19,
+      "estimate": 18,
+      "error": 0.5
+    },
+    {
+      "id": 3,
+      "window": 3,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 18,
+      "estimate": 17,
+      "error": 0
+    },
+    {
+      "id": 3,
+      "window": 4,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 17,
+      "estimate": 17,
+      "error": 1
+    },
+    {
+      "id": 3,
+      "window": 5,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 3,
+      "window": 6,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 3,
+      "window": 7,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 17,
+      "estimate": 17,
+      "error": 0
+    },
+    {
+      "id": 6,
+      "window": 0,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 21,
+      "estimate": 19,
+      "error": 1
+    },
+    {
+      "id": 6,
+      "window": 1,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 23,
+      "estimate": 20,
+      "error": 0
+    },
+    {
+      "id": 6,
+      "window": 2,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 22,
+      "estimate": 19,
+      "error": 0
+    },
+    {
+      "id": 6,
+      "window": 3,
+      "raters": [
+        20,
+        21
+      ],
+      "eligible": true,
+      "reference": 20.5,
+      "crossings": 21,
+      "estimate": 19,
+      "error": 1.5
+    },
+    {
+      "id": 6,
+      "window": 4,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 22,
+      "estimate": 19,
+      "error": 1
+    },
+    {
+      "id": 6,
+      "window": 5,
+      "raters": [
+        21,
+        20
+      ],
+      "eligible": true,
+      "reference": 20.5,
+      "crossings": 21,
+      "estimate": 19,
+      "error": 1.5
+    },
+    {
+      "id": 6,
+      "window": 6,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 20,
+      "estimate": 19,
+      "error": 1
+    },
+    {
+      "id": 6,
+      "window": 7,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 21,
+      "estimate": 19,
+      "error": 1
+    },
+    {
+      "id": 9,
+      "window": 0,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 44,
+      "estimate": 20,
+      "error": 0
+    },
+    {
+      "id": 9,
+      "window": 1,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 34,
+      "estimate": 20,
+      "error": 0
+    },
+    {
+      "id": 9,
+      "window": 2,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 43,
+      "estimate": 20,
+      "error": 0
+    },
+    {
+      "id": 9,
+      "window": 3,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 38,
+      "estimate": 20,
+      "error": 0
+    },
+    {
+      "id": 9,
+      "window": 4,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 40,
+      "estimate": 20,
+      "error": 0
+    },
+    {
+      "id": 9,
+      "window": 5,
+      "raters": [
+        20,
+        21
+      ],
+      "eligible": true,
+      "reference": 20.5,
+      "crossings": 43,
+      "estimate": 20,
+      "error": 0.5
+    },
+    {
+      "id": 9,
+      "window": 6,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 40,
+      "estimate": 20,
+      "error": 0
+    },
+    {
+      "id": 9,
+      "window": 7,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 41,
+      "estimate": 20,
+      "error": 0
+    },
+    {
+      "id": 12,
+      "window": 0,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 19,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 12,
+      "window": 1,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 19,
+      "estimate": 18,
+      "error": 1
+    },
+    {
+      "id": 12,
+      "window": 2,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 1
+    },
+    {
+      "id": 12,
+      "window": 3,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 17,
+      "estimate": 16,
+      "error": 1
+    },
+    {
+      "id": 12,
+      "window": 4,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 19,
+      "estimate": 18,
+      "error": 1
+    },
+    {
+      "id": 12,
+      "window": 5,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 20,
+      "estimate": 20,
+      "error": 0
+    },
+    {
+      "id": 12,
+      "window": 6,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 21,
+      "estimate": 20,
+      "error": 0
+    },
+    {
+      "id": 12,
+      "window": 7,
+      "raters": [
+        19,
+        20
+      ],
+      "eligible": true,
+      "reference": 19.5,
+      "crossings": 19,
+      "estimate": 18,
+      "error": 1.5
+    },
+    {
+      "id": 15,
+      "window": 0,
+      "raters": [
+        15,
+        16
+      ],
+      "eligible": true,
+      "reference": 15.5,
+      "crossings": 16,
+      "estimate": 14,
+      "error": 1.5
+    },
+    {
+      "id": 15,
+      "window": 1,
+      "raters": [
+        15,
+        16
+      ],
+      "eligible": true,
+      "reference": 15.5,
+      "crossings": 15,
+      "estimate": 14,
+      "error": 1.5
+    },
+    {
+      "id": 15,
+      "window": 2,
+      "raters": [
+        15,
+        15
+      ],
+      "eligible": true,
+      "reference": 15,
+      "crossings": 15,
+      "estimate": 15,
+      "error": 0
+    },
+    {
+      "id": 15,
+      "window": 3,
+      "raters": [
+        13,
+        14
+      ],
+      "eligible": true,
+      "reference": 13.5,
+      "crossings": 14,
+      "estimate": 13,
+      "error": 0.5
+    },
+    {
+      "id": 15,
+      "window": 4,
+      "raters": [
+        15,
+        15
+      ],
+      "eligible": true,
+      "reference": 15,
+      "crossings": 15,
+      "estimate": 15,
+      "error": 0
+    },
+    {
+      "id": 15,
+      "window": 5,
+      "raters": [
+        15,
+        15
+      ],
+      "eligible": true,
+      "reference": 15,
+      "crossings": 15,
+      "estimate": 14,
+      "error": 1
+    },
+    {
+      "id": 15,
+      "window": 6,
+      "raters": [
+        11,
+        16
+      ],
+      "eligible": true,
+      "reference": 13.5,
+      "crossings": 16,
+      "estimate": 13,
+      "error": 0.5
+    },
+    {
+      "id": 15,
+      "window": 7,
+      "raters": [
+        11,
+        17
+      ],
+      "eligible": true,
+      "reference": 14,
+      "crossings": 26,
+      "estimate": 14,
+      "error": 0
+    },
+    {
+      "id": 18,
+      "window": 0,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 18,
+      "window": 1,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 18,
+      "window": 2,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 18,
+      "window": 3,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 17,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 18,
+      "window": 4,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 17,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 18,
+      "window": 5,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 17,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 18,
+      "window": 6,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 20,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 18,
+      "window": 7,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 17,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 21,
+      "window": 0,
+      "raters": [
+        15,
+        15
+      ],
+      "eligible": true,
+      "reference": 15,
+      "crossings": 38,
+      "estimate": 15,
+      "error": 0
+    },
+    {
+      "id": 21,
+      "window": 1,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 23,
+      "estimate": 19,
+      "error": 1
+    },
+    {
+      "id": 21,
+      "window": 2,
+      "raters": [
+        16,
+        16
+      ],
+      "eligible": true,
+      "reference": 16,
+      "crossings": 31,
+      "estimate": 16,
+      "error": 0
+    },
+    {
+      "id": 21,
+      "window": 3,
+      "raters": [
+        16,
+        17
+      ],
+      "eligible": true,
+      "reference": 16.5,
+      "crossings": 25,
+      "estimate": 16,
+      "error": 0.5
+    },
+    {
+      "id": 21,
+      "window": 4,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 25,
+      "estimate": 18,
+      "error": 1
+    },
+    {
+      "id": 21,
+      "window": 5,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 32,
+      "estimate": 19,
+      "error": 0
+    },
+    {
+      "id": 21,
+      "window": 6,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 26,
+      "estimate": 19,
+      "error": 0
+    },
+    {
+      "id": 21,
+      "window": 7,
+      "raters": [
+        21,
+        21
+      ],
+      "eligible": true,
+      "reference": 21,
+      "crossings": 27,
+      "estimate": 21,
+      "error": 0
+    },
+    {
+      "id": 24,
+      "window": 0,
+      "raters": [
+        23,
+        23
+      ],
+      "eligible": true,
+      "reference": 23,
+      "crossings": 23,
+      "estimate": 23,
+      "error": 0
+    },
+    {
+      "id": 24,
+      "window": 1,
+      "raters": [
+        23,
+        23
+      ],
+      "eligible": true,
+      "reference": 23,
+      "crossings": 23,
+      "estimate": 23,
+      "error": 0
+    },
+    {
+      "id": 24,
+      "window": 2,
+      "raters": [
+        22,
+        22
+      ],
+      "eligible": true,
+      "reference": 22,
+      "crossings": 23,
+      "estimate": 22,
+      "error": 0
+    },
+    {
+      "id": 24,
+      "window": 3,
+      "raters": [
+        23,
+        23
+      ],
+      "eligible": true,
+      "reference": 23,
+      "crossings": 22,
+      "estimate": 22,
+      "error": 1
+    },
+    {
+      "id": 24,
+      "window": 4,
+      "raters": [
+        22,
+        22
+      ],
+      "eligible": true,
+      "reference": 22,
+      "crossings": 22,
+      "estimate": 22,
+      "error": 0
+    },
+    {
+      "id": 24,
+      "window": 5,
+      "raters": [
+        23,
+        23
+      ],
+      "eligible": true,
+      "reference": 23,
+      "crossings": 22,
+      "estimate": 23,
+      "error": 0
+    },
+    {
+      "id": 24,
+      "window": 6,
+      "raters": [
+        22,
+        22
+      ],
+      "eligible": true,
+      "reference": 22,
+      "crossings": 22,
+      "estimate": 22,
+      "error": 0
+    },
+    {
+      "id": 24,
+      "window": 7,
+      "raters": [
+        22,
+        22
+      ],
+      "eligible": true,
+      "reference": 22,
+      "crossings": 22,
+      "estimate": 22,
+      "error": 0
+    },
+    {
+      "id": 27,
+      "window": 0,
+      "raters": [
+        11,
+        11
+      ],
+      "eligible": true,
+      "reference": 11,
+      "crossings": 14,
+      "estimate": 11,
+      "error": 0
+    },
+    {
+      "id": 27,
+      "window": 1,
+      "raters": [
+        11,
+        11
+      ],
+      "eligible": true,
+      "reference": 11,
+      "crossings": 21,
+      "estimate": 11,
+      "error": 0
+    },
+    {
+      "id": 27,
+      "window": 2,
+      "raters": [
+        11,
+        11
+      ],
+      "eligible": true,
+      "reference": 11,
+      "crossings": 29,
+      "estimate": 11,
+      "error": 0
+    },
+    {
+      "id": 27,
+      "window": 3,
+      "raters": [
+        11,
+        11
+      ],
+      "eligible": true,
+      "reference": 11,
+      "crossings": 22,
+      "estimate": 11,
+      "error": 0
+    },
+    {
+      "id": 27,
+      "window": 4,
+      "raters": [
+        11,
+        10
+      ],
+      "eligible": true,
+      "reference": 10.5,
+      "crossings": 24,
+      "estimate": 10,
+      "error": 0.5
+    },
+    {
+      "id": 27,
+      "window": 5,
+      "raters": [
+        9,
+        11
+      ],
+      "eligible": true,
+      "reference": 10,
+      "crossings": 17,
+      "estimate": 11,
+      "error": 1
+    },
+    {
+      "id": 27,
+      "window": 6,
+      "raters": [
+        11,
+        10
+      ],
+      "eligible": true,
+      "reference": 10.5,
+      "crossings": 19,
+      "estimate": 10,
+      "error": 0.5
+    },
+    {
+      "id": 27,
+      "window": 7,
+      "raters": [
+        7,
+        14
+      ],
+      "eligible": true,
+      "reference": 10.5,
+      "crossings": 20,
+      "estimate": 15,
+      "error": 4.5
+    },
+    {
+      "id": 30,
+      "window": 0,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 23,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 30,
+      "window": 1,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 28,
+      "estimate": 16,
+      "error": 1
+    },
+    {
+      "id": 30,
+      "window": 2,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 1
+    },
+    {
+      "id": 30,
+      "window": 3,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 19,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 30,
+      "window": 4,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 20,
+      "estimate": 18,
+      "error": 1
+    },
+    {
+      "id": 30,
+      "window": 5,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 20,
+      "estimate": 20,
+      "error": 0
+    },
+    {
+      "id": 30,
+      "window": 6,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 21,
+      "estimate": 19,
+      "error": 0
+    },
+    {
+      "id": 30,
+      "window": 7,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 21,
+      "estimate": 19,
+      "error": 0
+    },
+    {
+      "id": 33,
+      "window": 0,
+      "raters": [
+        15,
+        14
+      ],
+      "eligible": true,
+      "reference": 14.5,
+      "crossings": 16,
+      "estimate": 13,
+      "error": 1.5
+    },
+    {
+      "id": 33,
+      "window": 1,
+      "raters": [
+        13,
+        13
+      ],
+      "eligible": true,
+      "reference": 13,
+      "crossings": 15,
+      "estimate": 14,
+      "error": 1
+    },
+    {
+      "id": 33,
+      "window": 2,
+      "raters": [
+        12,
+        12
+      ],
+      "eligible": true,
+      "reference": 12,
+      "crossings": 13,
+      "estimate": 12,
+      "error": 0
+    },
+    {
+      "id": 33,
+      "window": 3,
+      "raters": [
+        13,
+        13
+      ],
+      "eligible": true,
+      "reference": 13,
+      "crossings": 12,
+      "estimate": 12,
+      "error": 1
+    },
+    {
+      "id": 33,
+      "window": 4,
+      "raters": [
+        14,
+        14
+      ],
+      "eligible": true,
+      "reference": 14,
+      "crossings": 15,
+      "estimate": 14,
+      "error": 0
+    },
+    {
+      "id": 33,
+      "window": 5,
+      "raters": [
+        14,
+        14
+      ],
+      "eligible": true,
+      "reference": 14,
+      "crossings": 18,
+      "estimate": 15,
+      "error": 1
+    },
+    {
+      "id": 33,
+      "window": 6,
+      "raters": [
+        14,
+        14
+      ],
+      "eligible": true,
+      "reference": 14,
+      "crossings": 18,
+      "estimate": 13,
+      "error": 1
+    },
+    {
+      "id": 33,
+      "window": 7,
+      "raters": [
+        12,
+        12
+      ],
+      "eligible": true,
+      "reference": 12,
+      "crossings": 20,
+      "estimate": 15,
+      "error": 3
+    },
+    {
+      "id": 36,
+      "window": 0,
+      "raters": [
+        19,
+        18
+      ],
+      "eligible": true,
+      "reference": 18.5,
+      "crossings": 19,
+      "estimate": 20,
+      "error": 1.5
+    },
+    {
+      "id": 36,
+      "window": 1,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 19,
+      "estimate": 19,
+      "error": 0
+    },
+    {
+      "id": 36,
+      "window": 2,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 19,
+      "estimate": 19,
+      "error": 0
+    },
+    {
+      "id": 36,
+      "window": 3,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 19,
+      "estimate": 19,
+      "error": 0
+    },
+    {
+      "id": 36,
+      "window": 4,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 36,
+      "window": 5,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 17,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 36,
+      "window": 6,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 19,
+      "estimate": 19,
+      "error": 1
+    },
+    {
+      "id": 36,
+      "window": 7,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 19,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 39,
+      "window": 0,
+      "raters": [
+        15,
+        15
+      ],
+      "eligible": true,
+      "reference": 15,
+      "crossings": 15,
+      "estimate": 14,
+      "error": 1
+    },
+    {
+      "id": 39,
+      "window": 1,
+      "raters": [
+        14,
+        14
+      ],
+      "eligible": true,
+      "reference": 14,
+      "crossings": 17,
+      "estimate": 14,
+      "error": 0
+    },
+    {
+      "id": 39,
+      "window": 2,
+      "raters": [
+        15,
+        15
+      ],
+      "eligible": true,
+      "reference": 15,
+      "crossings": 14,
+      "estimate": 14,
+      "error": 1
+    },
+    {
+      "id": 39,
+      "window": 3,
+      "raters": [
+        15,
+        15
+      ],
+      "eligible": true,
+      "reference": 15,
+      "crossings": 15,
+      "estimate": 14,
+      "error": 1
+    },
+    {
+      "id": 39,
+      "window": 4,
+      "raters": [
+        14,
+        14
+      ],
+      "eligible": true,
+      "reference": 14,
+      "crossings": 14,
+      "estimate": 14,
+      "error": 0
+    },
+    {
+      "id": 39,
+      "window": 5,
+      "raters": [
+        15,
+        15
+      ],
+      "eligible": true,
+      "reference": 15,
+      "crossings": 15,
+      "estimate": 15,
+      "error": 0
+    },
+    {
+      "id": 39,
+      "window": 6,
+      "raters": [
+        13,
+        13
+      ],
+      "eligible": true,
+      "reference": 13,
+      "crossings": 13,
+      "estimate": 13,
+      "error": 0
+    },
+    {
+      "id": 39,
+      "window": 7,
+      "raters": [
+        13,
+        13
+      ],
+      "eligible": true,
+      "reference": 13,
+      "crossings": 13,
+      "estimate": 13,
+      "error": 0
+    },
+    {
+      "id": 42,
+      "window": 0,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 18,
+      "estimate": 17,
+      "error": 0
+    },
+    {
+      "id": 42,
+      "window": 1,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 19,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 42,
+      "window": 2,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 17,
+      "estimate": 17,
+      "error": 0
+    },
+    {
+      "id": 42,
+      "window": 3,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 17,
+      "estimate": 17,
+      "error": 0
+    },
+    {
+      "id": 42,
+      "window": 4,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 18,
+      "estimate": 17,
+      "error": 0
+    },
+    {
+      "id": 42,
+      "window": 5,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 18,
+      "estimate": 17,
+      "error": 1
+    },
+    {
+      "id": 42,
+      "window": 6,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 17,
+      "estimate": 17,
+      "error": 0
+    },
+    {
+      "id": 42,
+      "window": 7,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 18,
+      "estimate": 17,
+      "error": 0
+    },
+    {
+      "id": 45,
+      "window": 0,
+      "raters": [
+        15,
+        15
+      ],
+      "eligible": true,
+      "reference": 15,
+      "crossings": 16,
+      "estimate": 15,
+      "error": 0
+    },
+    {
+      "id": 45,
+      "window": 1,
+      "raters": [
+        16,
+        16
+      ],
+      "eligible": true,
+      "reference": 16,
+      "crossings": 15,
+      "estimate": 15,
+      "error": 1
+    },
+    {
+      "id": 45,
+      "window": 2,
+      "raters": [
+        16,
+        16
+      ],
+      "eligible": true,
+      "reference": 16,
+      "crossings": 16,
+      "estimate": 16,
+      "error": 0
+    },
+    {
+      "id": 45,
+      "window": 3,
+      "raters": [
+        16,
+        16
+      ],
+      "eligible": true,
+      "reference": 16,
+      "crossings": 18,
+      "estimate": 16,
+      "error": 0
+    },
+    {
+      "id": 45,
+      "window": 4,
+      "raters": [
+        16,
+        16
+      ],
+      "eligible": true,
+      "reference": 16,
+      "crossings": 16,
+      "estimate": 16,
+      "error": 0
+    },
+    {
+      "id": 45,
+      "window": 5,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 17,
+      "estimate": 16,
+      "error": 1
+    },
+    {
+      "id": 45,
+      "window": 6,
+      "raters": [
+        16,
+        16
+      ],
+      "eligible": true,
+      "reference": 16,
+      "crossings": 16,
+      "estimate": 16,
+      "error": 0
+    },
+    {
+      "id": 45,
+      "window": 7,
+      "raters": [
+        16,
+        16
+      ],
+      "eligible": true,
+      "reference": 16,
+      "crossings": 16,
+      "estimate": 16,
+      "error": 0
+    },
+    {
+      "id": 48,
+      "window": 0,
+      "raters": [
+        13,
+        16
+      ],
+      "eligible": true,
+      "reference": 14.5,
+      "crossings": 20,
+      "estimate": 16,
+      "error": 1.5
+    },
+    {
+      "id": 48,
+      "window": 1,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 17,
+      "estimate": 16,
+      "error": 1
+    },
+    {
+      "id": 48,
+      "window": 2,
+      "raters": [
+        17,
+        17
+      ],
+      "eligible": true,
+      "reference": 17,
+      "crossings": 18,
+      "estimate": 17,
+      "error": 0
+    },
+    {
+      "id": 48,
+      "window": 3,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 17,
+      "estimate": 17,
+      "error": 1
+    },
+    {
+      "id": 48,
+      "window": 4,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 48,
+      "window": 5,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 19,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 48,
+      "window": 6,
+      "raters": [
+        20,
+        20
+      ],
+      "eligible": true,
+      "reference": 20,
+      "crossings": 19,
+      "estimate": 19,
+      "error": 1
+    },
+    {
+      "id": 48,
+      "window": 7,
+      "raters": [
+        19,
+        17
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 22,
+      "estimate": 21,
+      "error": 3
+    },
+    {
+      "id": 51,
+      "window": 0,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 17,
+      "estimate": 17,
+      "error": 1
+    },
+    {
+      "id": 51,
+      "window": 1,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 18,
+      "estimate": 19,
+      "error": 0
+    },
+    {
+      "id": 51,
+      "window": 2,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 51,
+      "window": 3,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 51,
+      "window": 4,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 19,
+      "estimate": 19,
+      "error": 0
+    },
+    {
+      "id": 51,
+      "window": 5,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 18,
+      "estimate": 18,
+      "error": 0
+    },
+    {
+      "id": 51,
+      "window": 6,
+      "raters": [
+        19,
+        19
+      ],
+      "eligible": true,
+      "reference": 19,
+      "crossings": 19,
+      "estimate": 19,
+      "error": 0
+    },
+    {
+      "id": 51,
+      "window": 7,
+      "raters": [
+        18,
+        18
+      ],
+      "eligible": true,
+      "reference": 18,
+      "crossings": 19,
+      "estimate": 18,
+      "error": 0
+    }
+  ]
+}

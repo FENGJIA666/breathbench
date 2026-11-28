@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Review respiratory waveforms and compare a signal-based breath counter with two independent readers on held-out BIDMC recordings.">
+  <title>BreathBench · Respiratory signal review</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#workbench">Skip to workbench</a>
+  <header class="mast">
+    <div class="shell mast-inner">
+      <a class="brand" href="#workbench" aria-label="BreathBench workbench"><span aria-hidden="true" class="brand-mark">∿</span>BreathBench</a>
+      <nav aria-label="Main navigation"><a href="#workbench">Workbench</a><a href="#evaluation">Evaluation</a><a href="#method">Method</a></nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section id="workbench" aria-labelledby="workbench-title">
+      <div class="intro"><div><h1 id="workbench-title" tabindex="-1">Respiratory signal review</h1><p>Inspect a minute of impedance respiration and compare the estimated rate with two human readers.</p></div><span class="research">Research use only</span></div>
+      <div class="controls">
+        <label for="record">Recording<select id="record" disabled><option>Loading…</option></select></label>
+        <label for="window">Time window<select id="window" disabled><option>Loading…</option></select></label>
+        <button class="primary" id="run" type="button" disabled><span aria-hidden="true">▶</span> Run estimate</button>
+      </div>
+      <div id="load-error" role="alert" hidden></div>
+      <div class="bench-grid">
+        <section class="plot-panel" aria-labelledby="trace-title">
+          <div class="plot-heading"><div><div class="plot-kicker">RESP · Impedance</div><h2 id="trace-title">Respiratory waveform</h2></div><span class="frequency">12.5 Hz</span></div>
+          <svg id="wave" role="img" aria-labelledby="chart-name chart-description"><title id="chart-name">Impedance respiration waveform</title><desc id="chart-description">Loading the signal.</desc></svg>
+          <div class="plot-foot"><span class="legend"><i aria-hidden="true"></i> Detected peaks</span><div class="switches"><label><input type="checkbox" id="show-a" disabled> Rater A</label><label><input type="checkbox" id="show-b" disabled> Rater B</label></div></div>
+        </section>
+        <section class="result-panel" aria-labelledby="result-title" aria-live="polite" aria-atomic="true">
+          <div class="result-head"><h2 id="result-title">Window result</h2><span class="result-status" id="result-state">Ready</span></div>
+          <div class="rate-row"><strong id="rate">—</strong><span>breaths/min</span></div>
+          <dl class="stats"><div><dt>Human reference</dt><dd id="ref">—</dd></div><div><dt>Absolute error</dt><dd id="error">—</dd></div><div><dt>Rater A / Rater B</dt><dd id="counts">—</dd></div></dl>
+          <p class="result-note" id="result-note">Run the estimator on this waveform to see how its count compares.</p>
+        </section>
+      </div>
+    </section>
+    <section id="evaluation" class="evidence" aria-labelledby="cohort-title">
+      <div class="section-head"><div><h2 id="cohort-title">Held-out evaluation</h2><p id="cohort-desc">Loading the recording-level split.</p></div><button id="worst" type="button" class="secondary" disabled>Inspect largest error <span aria-hidden="true">↗</span></button></div>
+      <dl class="metrics">
+        <div><dt>Mean absolute error</dt><dd id="mae">—</dd><small>breaths/min · estimated windows</small></div>
+        <div><dt>Constant baseline error</dt><dd id="baseline-mae">—</dd><small id="baseline-label">Development-set median</small></div>
+        <div><dt>Within 2 breaths/min</dt><dd id="within">—</dd><small id="within-label">Among estimated, eligible windows</small></div>
+        <div><dt>Estimate coverage</dt><dd id="coverage">—</dd><small id="coverage-label">Among reference-eligible windows</small></div>
+      </dl>
+      <p id="cohort-detail" class="cohort-detail"></p>
+    </section>
+    <section id="method" class="method" aria-labelledby="method-title">
+      <div><h2 id="method-title">How to read a result</h2><p>The estimator counts peaks in the impedance signal. Each window lasts exactly one minute, so a breath count is also a rate in breaths/min.</p><p>Two readers marked breaths on the same trace. Their mean count is the reference. Scoring requires at least two marks from each reader.</p></div>
+      <div><h2>Limitations</h2><p>Movement and shallow or irregular cycles can hide breaths or create extra peaks. The readers use the same signal as the estimator, so shared errors can escape detection.</p><p>This retrospective adult critical-care dataset cannot establish safety for patient monitoring, alarms or treatment decisions.</p></div>
+    </section>
+  </main>
+  <footer><div class="shell foot-inner"><span>BreathBench contains data from the <a href="https://physionet.org/content/bidmc/1.0.0/">BIDMC PPG and Respiration Dataset v1.0.0 on PhysioNet</a>, available under <a href="https://opendatacommons.org/licenses/by/1-0/">ODC-By 1.0</a>. <a href="./ATTRIBUTION.md">Data credits and modifications</a>.</span></div></footer>
+</body></html>
